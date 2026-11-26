@@ -3,38 +3,100 @@
 // QUESTION:
 // Create a Go program and complete these tasks:
 //
-// 1. Declare one string variable without a value. Assign a name to it later.
-// 2. Declare one variable with var and let Go infer its type from the value.
-// 3. Declare one string variable with its type and value together.
-// 4. Declare two int variables together without values. Assign values to them later.
-// 5. Declare and initialize two int variables together.
-// 6. Declare two variables of different types together and let Go infer both types.
-// 7. Create one grouped var declaration (var (...)) containing:
-//    - one int variable declared without a value
-//    - one variable initialized with type inference
-//    - one int variable declared with its type and value
-//    - two different-type variables initialized together
-//    - two string variables declared without values
-//    Assign values later to every variable that has no initial value.
-// 8. Create one string variable using short declaration (:=).
-// 9. Use short declaration (:=) to create two variables of different types together.
+// 1. Declare a string variable without a value, then assign "Vansh" later.
+// 2. Declare city using var with type inference and value "Jind".
+// 3. Declare country with an explicit type and value "India".
+// 4. Declare age and year together as int variables without values, then assign 22 and 2026.
+// 5. Declare and initialize two int variables together with values 10 and 20.
+// 6. Declare two variables of different types together with values 95 and "Passed".
+// 7. Create a grouped var (...) declaration containing:
+//    - one int without a value, then assign 50
+//    - one variable with inferred type and value "Hello Go"
+//    - one int with explicit type and value 100
+//    - two different-type variables initialized together with 3 and "Active"
+//    - two string variables without values, then assign "Backend" and "Developer"
+// 8. Declare nickname using := with value "Vanshu".
+// 9. Declare two different-type variables together using := with values 1 and "Go".
 //
-// Finally, print every variable using fmt.Println().
+// Print every variable with its label and value in this exact format:
 //
 // EXPECTED OUTPUT:
-// The output must display every variable's assigned value.
-// You can choose sensible values, such as Vansh, Jind, India, 22, 2026,
-// 10, 20, 95, Passed, and Go.
+// Name: Vansh
+// City: Jind
+// Country: India
+// Age: 22
+// Year: 2026
+// First: 10
+// Second: 20
+// Score: 95
+// Status: Passed
+// Group Int: 50
+// Group Message: Hello Go
+// Group Explicit: 100
+// Group Count: 3
+// Group Status: Active
+// Group String 1: Backend
+// Group String 2: Developer
+// Nickname: Vanshu
+// Code: 1
+// Language: Go
 //
 // RULES:
-// - Use only the variable declaration styles learned on Page 2.
+// - Use only concepts from Page 2: var, grouped declarations, type inference,
+//   assignments, and :=.
 // - Do not use const, loops, conditions, or extra functions.
+// - Use fmt.Println().
 // - Run: go run assignment-02.go
+//
+// ANSWER (correct solution):
 
 package main
 
 import "fmt"
 
 func main() {
-	// Write your code here.
+	var name string
+	var city = "Jind"
+	var country string = "India"
+	var age, year int
+	var first, second int = 10, 20
+	var score, status = 95, "Passed"
+
+	var (
+		x              int
+		group_message  = "Hello Go"
+		group_explicit int = 100
+		dif1, dif2        = 3, "Active"
+		bd1, bd2      string
+	)
+
+	nickname := "Vanshu"
+	diff1, diff2 := 1, "Go"
+
+	name = "Vansh"
+	age = 22
+	year = 2026
+	x = 50
+	bd1 = "Backend"
+	bd2 = "Developer"
+
+	fmt.Println("Name:", name)
+	fmt.Println("City:", city)
+	fmt.Println("Country:", country)
+	fmt.Println("Age:", age)
+	fmt.Println("Year:", year)
+	fmt.Println("First:", first)
+	fmt.Println("Second:", second)
+	fmt.Println("Score:", score)
+	fmt.Println("Status:", status)
+	fmt.Println("Group Int:", x)
+	fmt.Println("Group Message:", group_message)
+	fmt.Println("Group Explicit:", group_explicit)
+	fmt.Println("Group Count:", dif1)
+	fmt.Println("Group Status:", dif2)
+	fmt.Println("Group String 1:", bd1)
+	fmt.Println("Group String 2:", bd2)
+	fmt.Println("Nickname:", nickname)
+	fmt.Println("Code:", diff1)
+	fmt.Println("Language:", diff2)
 }
